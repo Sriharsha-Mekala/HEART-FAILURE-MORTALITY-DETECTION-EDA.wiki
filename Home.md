@@ -1,0 +1,2 @@
+Welcome to the HEART-FAILURE-MORTALITY-DETECTION-EDA wiki!
+Extracted , Cleaned and balanced the heart patient data using the Python and Numpy pandas. Applied the RandomForest,KNN, and Logistic Regresion classification algorithms .
